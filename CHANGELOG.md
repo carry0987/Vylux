@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.3.2](https://github.com/carry0987/Vylux/compare/v2.3.1...v2.3.2) (2026-12-09)
+
+
+### deps
+
+* update Go dependencies ([#64](https://github.com/carry0987/Vylux/issues/64)) ([942f513](https://github.com/carry0987/Vylux/commit/942f513f6b0d423e32e1384dac286a464c299a4c))
+
 ## [2.3.1](https://github.com/carry0987/Vylux/compare/v2.3.0...v2.3.1) (2026-12-02)
 
 
